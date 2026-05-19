@@ -1,0 +1,14 @@
+From: Demo Bank Alerts <alerts@demo-bank.example>
+To: user@example.com
+Subject: =?UTF-8?B?5raI6LS55oiQ5Yqf?=
+Date: Sat, 04 Apr 2026 21:36:30 +0800
+Message-ID: <demo-bank-alert-2@demo-bank.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+您尾号 0293 的信用卡消费成功。
+交易时间：2026-04-04 21:36:00
+商户：零食
+金额：人民币 9.50
+尾号：0293

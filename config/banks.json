@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "id": "demo_bank_alert",
+      "label": "Demo Bank",
+      "enabled": true,
+      "senders": ["alerts@demo-bank.example"],
+      "subject_keywords": ["交易提醒", "消费成功"],
+      "body_contains": ["交易时间", "商户", "金额"],
+      "timezone": "Asia/Shanghai",
+      "currency": "CNY",
+      "note_template": "信用卡尾号{card_last4}",
+      "patterns": [
+        {
+          "name": "single_alert_cn",
+          "multi_match": false,
+          "regex": "交易时间[:：]\\s*(?P<date>\\d{4}[-/年]\\d{2}[-/月]\\d{2}(?:日)?)\\s+(?P<time>\\d{2}:\\d{2}(?::\\d{2})?).*?商户[:：]\\s*(?P<merchant>.+?)\\s*(?=金额[:：]).*?金额[:：]\\s*(?P<currency>人民币|CNY|USD|美元)?\\s*(?P<amount>-?\\d+(?:\\.\\d{1,2})?).*?尾号[:：]\\s*(?P<card_last4>\\d{4})"
+        }
+      ]
+    }
+  ]
+}

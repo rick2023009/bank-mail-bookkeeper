@@ -1,0 +1,14 @@
+From: Demo Bank Alerts <alerts@demo-bank.example>
+To: user@example.com
+Subject: =?UTF-8?B?5Lqk5piT5o+Q6YaS?=
+Date: Sat, 04 Apr 2026 20:44:00 +0800
+Message-ID: <demo-bank-alert-1@demo-bank.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+您尾号 0293 的信用卡消费成功。
+交易时间：2026-04-04 20:43:28
+商户：财付通-拼多多
+金额：CNY 100.00
+尾号：0293
